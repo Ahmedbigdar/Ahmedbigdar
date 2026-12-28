@@ -1,16 +1,20 @@
-## Hi there 👋
+# Ahmed Bigdar
 
-<!--
-**Ahmedbigdar/Ahmedbigdar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Développeur Web Junior — HTML, CSS, JavaScript, Node.js
 
-Here are some ideas to get you started:
+Technicien spécialisé en développement digital (OFPPT, 2023–2025), basé à Tan-Tan et disponible pour travailler à Agadir. Je développe des applications web front-end et back-end avec HTML, CSS, JavaScript et Node.js.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projets
+
+- [QuickCare](https://github.com/Ahmedbigdar/QuickCare) — Application de réservation de rendez-vous (booking appointment)
+- [RentalManager-Car](https://github.com/Ahmedbigdar/RentalManager-Car) — Application de gestion de location de voitures, en JavaScript — [Démo](https://rental-manager-car.vercel.app)
+
+## Compétences
+
+HTML · CSS · JavaScript · Node.js · Développement front-end · Développement back-end
+
+## Contact
+
+- Email : ahmedbigdar2004@gmail.com
+- GitHub : https://github.com/Ahmedbigdar
+- Localisation : Tan-Tan / Agadir, Maroc
